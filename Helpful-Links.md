@@ -12,3 +12,14 @@ SVN
 SQLite
 ======
 - https://gist.github.com/vincent178/10889334
+
+
+
+Colors
+======
+- https://material.io/guidelines/style/color.html
+
+
+Jpane layouts
+======
+- http://docs.oracle.com/javase/tutorial/uiswing/layout/border.html
